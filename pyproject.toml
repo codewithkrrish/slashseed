@@ -1,0 +1,9 @@
+[project]
+name = "slashseed"
+version = "1.0.0"
+description = "Slash-command-only discord.py bot starter with sync modes, guards and tests"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
